@@ -1,0 +1,112 @@
+/* Reset básico para consistência */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #f1f8e9); /* Gradiente azul-claro para verde-claro, como em clínicas */
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container principal */
+main {
+    max-width: 600px;
+    width: 100%;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    text-align: center;
+}
+
+/* Div da senha */
+.Senha {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Títulos */
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #1976d2; /* Azul escuro para títulos */
+}
+
+h2:first-of-type {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #0d47a1; /* Azul mais escuro para o título principal */
+}
+
+/* Senha atual (destacada) */
+#senha {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #388e3c; /* Verde para destacar a senha */
+    background: #e8f5e8; /* Fundo verde claro */
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    border: 2px solid #4caf50;
+    transition: transform 0.3s ease; /* Animação ao atualizar */
+}
+
+#senha:hover {
+    transform: scale(1.05); /* Leve zoom no hover */
+}
+
+/* Histórico */
+#historico {
+    margin-top: 20px;
+    text-align: left;
+    max-height: 300px;
+    overflow-y: auto; /* Scroll se houver muitas entradas */
+}
+
+/* Estilos para os alertas (simulando Bootstrap) */
+.alert {
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border-left: 4px solid #2196f3; /* Azul para alert-primary */
+    background-color: #e3f2fd;
+    color: #0d47a1;
+    font-size: 1rem;
+    transition: opacity 0.3s ease;
+}
+
+.alert strong {
+    font-weight: bold;
+    color: #1976d2;
+}
+
+/* Responsividade para mobile */
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+    }
+    
+    #senha {
+        font-size: 2.5rem;
+        padding: 15px;
+    }
+    
+    h2 {
+        font-size: 1.2rem;
+    }
+}
+#relogio{
+    font-size: 1.2rem;
+    color: #555;
+    margin-top: 10px;
+}
